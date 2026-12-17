@@ -2,7 +2,7 @@
 
 > 실거래 신고 약 100만 건으로 "전세 소멸" 보도를 검증하고, 그 변화가 언제, 어디서, 누구에게 더 크게 일어났는지 분석한 개인 프로젝트
 
-**바로 보기:** [요약 PDF](서울_아파트_전세소멸_분석_포트폴리오.pdf) · [분석 노트북](jeonse_wolse_analysis.ipynb) · [데이터 수집 코드](collect_api.py) · [분석 계획](docs/analysis_plan.md)
+**바로 보기:** [분석 노트북](jeonse_wolse_analysis.ipynb) · [데이터 수집 코드](collect_api.py) · [분석 계획](docs/analysis_plan.md)
 
 | 데이터 | 범위 | 도구 | 역할 |
 |---|---|---|---|
@@ -122,9 +122,7 @@ jupyter nbconvert --to notebook --execute jeonse_wolse_analysis.ipynb
 ├── jeonse_wolse_analysis.ipynb  # 정제 → 가설별 검정 → 시각화 → 결론
 ├── jeonse_wolse_analysis.html   # 노트북 HTML 버전
 ├── scripts/export_agg.py        # 포트폴리오 페이지용 집계 데이터 생성
-├── scripts/make_pdf.py          # 포트폴리오 PDF 생성
 ├── docs/analysis_plan.md        # 분석 설계서
 ├── figures/                     # 차트 8개
-├── 서울_아파트_전세소멸_분석_포트폴리오.pdf  # 포트폴리오 PDF
 └── data/raw_rent.csv.gz         # 수집 원본 (약 24MB)
 ```
